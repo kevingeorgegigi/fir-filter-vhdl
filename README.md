@@ -125,21 +125,3 @@ or a DE10-Lite):
    listen to a low-pass-filtered signal live — a nice thing to film for a
    portfolio video.
 
-## Resume bullet points
-
-Some ways to phrase this project for a resume/portfolio, adjust to taste:
-
-- Designed and verified a parameterized, pipelined FIR low-pass filter in
-  VHDL with fixed-point (Q1.15) arithmetic, targeting FPGA synthesis
-  (Vivado/Quartus-compatible RTL).
-- Built a Python-based coefficient generation flow (SciPy windowed-sinc
-  design + fixed-point quantization) that auto-generates the VHDL
-  coefficient package, keeping filter design and RTL implementation
-  decoupled and regenerable.
-- Wrote a GHDL-based self-checking testbench and a NumPy golden reference
-  model; verified the RTL output bit-exactly (0 LSB error) against the
-  reference across a two-tone test signal, including pipeline-latency
-  alignment.
-- Produced frequency-response and time-domain verification plots to
-  visually confirm passband/stopband behavior against the filter's
-  intended design specification.
